@@ -10,7 +10,7 @@ class Solution {
 
         }
         long ans = 1;
-        long mod = 1000000007;
+        long mod = (long)1e9+7;
         for(int i = 0;i<n;i++){
         ans = (ans*arr[i])%mod;
         }
